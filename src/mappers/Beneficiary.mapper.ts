@@ -1,5 +1,5 @@
-import type { BeneficiaryApi, createBeneficiaryFormValues } from "../../schemas/Beneficiary.schema";
-import type { Beneficiary } from "../../types/Beneficiary.type";
+import type { BeneficiaryApi, createBeneficiaryFormValues } from "../models/schemas/Beneficiary.schema";
+import type { Beneficiary } from "../models/types/Beneficiary.type";
 
 export const mapBeneficiaryApiToBeneficiary = (
   apiModel: BeneficiaryApi

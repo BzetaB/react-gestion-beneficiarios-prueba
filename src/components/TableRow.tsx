@@ -1,4 +1,4 @@
-import type { Beneficiary } from "../types/Beneficiary.type";
+import type { Beneficiary } from "../models/types/Beneficiary.type";
 
 interface TableRowProps {
     beneficiary: Beneficiary;

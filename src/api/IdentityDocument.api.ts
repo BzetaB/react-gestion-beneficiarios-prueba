@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { api } from "../Axios.config";
-import { allIdentityDocumentApiSchema, type AllIdentityDocumentApi } from "../../schemas/IdentityDocument.schema";
+import { api } from "./config/Axios.config";
+import { allIdentityDocumentApiSchema, type AllIdentityDocumentApi } from "../models/schemas/IdentityDocument.schema";
 
 export const getAllIdentityDocuments = async (
 

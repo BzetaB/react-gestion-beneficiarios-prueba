@@ -3,11 +3,11 @@ import { BeneficiariesTable } from "../components/BeneficiariesTable";
 import { SelectButton } from "../components/UI/SelectButton";
 import { STATUS_OPTIONS } from "../constants/Status.options";
 import type { StatusFilter } from "../constants/Status.options";
-import { Modal } from "../components/Modal";
+import { Modal } from "../components/UI/Modal";
 import { CreateBeneficiaryForm } from "../components/CreateBeneficiaryForm";
 import { useActiveIdentityDocuments } from "../hooks/useActiveIdentityDocuments";
-import type { Beneficiary } from "../types/Beneficiary.type";
-import { deleteBeneficiary } from "../api/services/Beneficiaries.api";
+import type { Beneficiary } from "../models/types/Beneficiary.type";
+import { deleteBeneficiary } from "../api/Beneficiaries.api";
 import { useDebounce } from "../hooks/useDebounce";
 
 export const BeneficiariesPage = () => {

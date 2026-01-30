@@ -1,12 +1,12 @@
 import { Controller, useForm } from "react-hook-form";
-import { createBeneficiaryFormSchema, type createBeneficiaryFormValues } from "../schemas/Beneficiary.schema";
+import { createBeneficiaryFormSchema, type createBeneficiaryFormValues } from "../models/schemas/Beneficiary.schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { SelectButton, type SelectOption } from "./UI/SelectButton";
 import { useEffect, useMemo, useState } from "react";
 import { useActiveIdentityDocuments } from "../hooks/useActiveIdentityDocuments";
-import type { DocumentInfo } from "../types/IdentityDocument.type";
-import { createBeneficiary, updatedBeneficiary } from "../api/services/Beneficiaries.api";
-import type { Beneficiary } from "../types/Beneficiary.type";
+import type { DocumentInfo } from "../models/types/IdentityDocument.type";
+import { createBeneficiary, updatedBeneficiary } from "../api/Beneficiaries.api";
+import type { Beneficiary } from "../models/types/Beneficiary.type";
 
 interface FormProps {
     onSuccess: () => void;

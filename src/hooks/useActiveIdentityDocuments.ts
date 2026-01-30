@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { SelectOption } from "../components/UI/SelectButton";
-import { getAllIdentityDocuments } from "../api/services/IdentityDocument.api";
-import type { AllIdentityDocumentApi } from "../schemas/IdentityDocument.schema";
+import { getAllIdentityDocuments } from "../api/IdentityDocument.api";
+import type { AllIdentityDocumentApi } from "../models/schemas/IdentityDocument.schema";
 
 export interface CountryDocumentsMap {
   [country: string]: string[];

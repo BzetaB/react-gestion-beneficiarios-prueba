@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { TableRow } from "./TableRow";
-import type { Beneficiary } from "../types/Beneficiary.type";
-import { getBeneficiariesWithTheirDocumentsInfo, searchBeneficiary } from "../api/services/Beneficiaries.api";
-import { mapBeneficiaryApiToBeneficiary } from "../api/mappers/Beneficiary.mapper";
+import type { Beneficiary } from "../models/types/Beneficiary.type";
+import { getBeneficiariesWithTheirDocumentsInfo, searchBeneficiary } from "../api/Beneficiaries.api";
+import { mapBeneficiaryApiToBeneficiary } from "../mappers/Beneficiary.mapper";
 import type { StatusFilter } from "../constants/Status.options";
-import { mapStatusFilterToIsActive } from "../api/mappers/StatusFilter,mapper";
+import { mapStatusFilterToIsActive } from "../mappers/StatusFilter,mapper";
+import { TableHeaders } from "../constants/Table.headers";
 
 interface BeneficiariesTableProps {
     statusFilter: StatusFilter;
@@ -16,14 +17,7 @@ interface BeneficiariesTableProps {
 
 export const BeneficiariesTable = ({ statusFilter, countryFilter, searchTerm, onEdit, onDelete }: BeneficiariesTableProps) => {
 
-    const headers = [
-        { label: "Beneficiario", align: "text-left" },
-        { label: "País", align: "text-left" },
-        { label: "Tipo Doc.", align: "text-center" },
-        { label: "N° Documento", align: "text-center" },
-        { label: "Estado", align: "text-center" },
-        { label: "Acciones", align: "text-center" },
-    ]
+    const headers = TableHeaders;
 
     const [data, setData] = useState<Beneficiary[]>([]);
     const [isLoading, setIsLoading] = useState(false);

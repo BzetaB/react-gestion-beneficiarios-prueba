@@ -1,4 +1,4 @@
-import type { StatusFilter } from "../../constants/Status.options";
+import type { StatusFilter } from "../constants/Status.options";
 
 export const mapStatusFilterToIsActive = (
   filter: StatusFilter

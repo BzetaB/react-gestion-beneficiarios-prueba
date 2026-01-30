@@ -5,9 +5,9 @@ import {
   type BeneficiaryApi,
   type createBeneficiaryFormValues,
   type updateBeneficiaryFormValues,
-} from "../../schemas/Beneficiary.schema";
-import { api } from "../Axios.config";
-import { mapBeneficiaryFormToApiPayload } from "../mappers/Beneficiary.mapper";
+} from "../models/schemas/Beneficiary.schema";
+import { api } from "./config/Axios.config";
+import { mapBeneficiaryFormToApiPayload } from "./../mappers/Beneficiary.mapper";
 
 export const getBeneficiariesWithTheirDocumentsInfo = async (
   isActive?: boolean,
